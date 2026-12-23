@@ -1,0 +1,2 @@
+lunar_python>=1.5.0
+x-iztro>=0.10.0,<0.11

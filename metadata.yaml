@@ -1,0 +1,22 @@
+name: astrbot_plugin_east_meta
+display_name: 东玄工具
+short_desc: 传统术数排盘计算：八字、紫微、六爻、梅花、奇门、大六壬、小六壬、黄历、飞星。
+desc: |
+  东玄排盘计算工具，只输出盘面与计算结果，不自动做吉凶解读。
+  包含八字四柱、紫微斗数、六爻纳甲、梅花易数、时家奇门、大六壬、小六壬、黄历择日信息、玄空紫白飞星。
+  涉及出生日期/时间等隐私信息的命令，在群聊中会提示建议私聊使用。
+version: "v1.0.0"
+author: 雨爲
+repo: ""
+category: entertainment
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+tags:
+  - 东玄
+  - 排盘
+  - 八字
+  - 紫微斗数
+  - 奇门遁甲
+  - 六爻

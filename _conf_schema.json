@@ -1,0 +1,4 @@
+{
+  "max_message_chars": {"description":"单条消息最大字符数","hint":"QQ 建议 2500-3000。","type":"int","default":2800},
+  "school_defaults": {"type":"object","description":"排盘默认口径（用户命令中可用 --参数覆盖）","items":{"ziwei_school":{"type":"string","default":"default","options":["default","zhongzhou"]},"ziwei_year":{"type":"string","default":"normal","options":["normal","exact"]},"ziwei_late_zi":{"type":"string","default":"forward","options":["forward","current"]},"ziwei_leap_month":{"type":"string","default":"split","options":["split","next-month","prev-month","origin"]},"ziwei_chart":{"type":"string","default":"heaven","options":["heaven","earth","human"]},"bazi_late_zi":{"type":"string","default":"next_day","options":["next_day","current"]},"bazi_yun_sect":{"type":"int","default":1,"options":[1,2]},"render_cards":{"type":"bool","default":true,"description":"复杂排盘以图片卡片优先展示，文本作为兼容回退"}}}
+}
